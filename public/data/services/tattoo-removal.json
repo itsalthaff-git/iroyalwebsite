@@ -1,0 +1,106 @@
+{
+    "name": "Tattoo Removal",
+    "slug": "tattoo-removal",
+    "banner": {
+        "title": "Tattoo Removal",
+        "description": "Get all your facial treatment under our specialized laser department with well-trained laser therapists. Our facial treatments are the cornerstone of achieving healthy, radiant skin. At Royal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you're battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you. At Royal Aesthetic.",
+        "imageUrl": "/assets/images/services/facial-treatments/facial-banner.png"
+    },
+    "serviceIntro": {
+        "mainSection": {
+            "title": "How it is done?",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "imageSrc": "/assets/images/services/facial-treatments/facial-treatment-image-2.png",
+            "list": [
+                "Hair Removal",
+                "Tattoo Removal",
+                "Soft Light",
+                "Pigmentation Removal",
+                "Acne Scar Removal"
+            ]
+        },
+        "subSection": {
+            "title": "Who can Do?",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "imageSrc": "/assets/images/services/facial-treatments/facial-treatment-image-1.png"
+        }
+    },
+    "outcomeData": {
+        "imageSrc": "/assets/images/services/facial-treatments/service-outcome.png",
+        "items": [
+            "Mild redness",
+            "Itching at the sites of injection",
+            "Mild pain and discomfort in the injection sites",
+            "Itching at the sites of injection"
+        ]
+    },
+    "doctors": [
+        {
+            "name": "Dr. Zeyad Alfayadh",
+            "title": "Prosthodontist - Implantologist",
+            "imageSrc": "/assets/images/services/facial-treatments/doctor.png",
+            "specialties": [
+                "Hair Removal",
+                "Tattoo Removal",
+                "Soft Light",
+                "Pigmentation Removal",
+                "Acne Scar Removal"
+            ]
+        },
+        {
+            "name": "Dr. Zeyad Alfayadh",
+            "title": "Prosthodontist - Implantologist",
+            "imageSrc": "/assets/images/services/facial-treatments/doctor.png",
+            "specialties": [
+                "Hair Removal",
+                "Tattoo Removal",
+                "Soft Light",
+                "Pigmentation Removal",
+                "Acne Scar Removal"
+            ]
+        },
+        {
+            "name": "Dr. Zeyad Alfayadh",
+            "title": "Prosthodontist - Implantologist",
+            "imageSrc": "/assets/images/services/facial-treatments/doctor.png",
+            "specialties": [
+                "Hair Removal",
+                "Tattoo Removal",
+                "Soft Light",
+                "Pigmentation Removal",
+                "Acne Scar Removal"
+            ]
+        }
+    ],
+    "resultsImages": [
+        {
+            "src": "/assets/images/services/facial-treatments/results-1.png"
+        },
+        {
+            "src": "/assets/images/services/facial-treatments/results-2.png"
+        },
+        {
+            "src": "/assets/images/services/facial-treatments/results-3.png"
+        },
+        {
+            "src": "/assets/images/services/facial-treatments/results-1.png"
+        },
+        {
+            "src": "assetss/images/services/facial-treatments/results-2.png"
+        }
+    ],
+    "faq": {
+        "questions": [
+            "What Do You Recommend For Sensitive Skin?",
+            "How Should I Test Your Products To Make Sure I Can Use Them?",
+            "Can I Use Your Products On My Infant Or Child?",
+            "When Will I See Results?"
+        ],
+        "answers": [
+            "Duas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio.",
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+            "The Tailwind CSS official website (https://tailwindcss.com/) offers comprehensive documentation, tutorials, and examples to help you get started.",
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        ]
+    }
+}
