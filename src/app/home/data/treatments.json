@@ -1,0 +1,181 @@
+[
+  {
+    "title": "HAIR CARE",
+    "imageSrc": "assets/images/treatments/hair-care.png",
+    "pointers": [
+      {
+        "text": "Hair Transplant",
+        "link": "/hair-removal",
+        "pointerType": 1,
+        "position": {
+          "top": "5%",
+          "left": "40%"
+        }
+      },
+      {
+        "text": "Hair Fall Treatments",
+        "link": "/hair-removal",
+        "pointerType": 2,
+        "position": {
+          "top": "40%",
+          "left": "55%"
+        }
+      },
+      {
+        "text": "Hair Growth Treatments",
+        "link": "/hair-removal",
+        "pointerType": 3,
+        "position": {
+          "top": "23%",
+          "left": "15%"
+        }
+      }
+    ]
+  },
+  {
+    "title": "SKIN CARE",
+    "imageSrc": "assets/images/treatments/skin-care.png",
+    "pointers": [
+      {
+        "text": "Hair Removal",
+        "link": "/hair-removal",
+        "pointerType": 4,
+        "position": {
+          "top": "20%",
+          "left": "70%"
+        }
+      },
+      {
+        "text": "Laser Treatments",
+        "link": "/laser-treatments",
+        "pointerType": 2,
+        "position": {
+          "top": "45%",
+          "left": "65%"
+        }
+      },
+      {
+        "text": "Soft Light",
+        "link": "/soft-light",
+        "pointerType": 3,
+        "position": {
+          "top": "70%",
+          "left": "25%"
+        }
+      },
+      {
+        "text": "Tattoo Removal",
+        "link": "/tattoo-removal",
+        "pointerType": 4,
+        "position": {
+          "top": "90%",
+          "left": "57%"
+        }
+      }
+    ]
+  },
+  {
+    "title": "BODY SHAPE",
+    "imageSrc": "assets/images/treatments/body-care.png",
+    "link": "Body Shape",
+    "pointers": [
+      {
+        "text": "Breast Lift",
+        "link": "/breast-lift",
+        "pointerType": 1,
+        "position": {
+          "top": "10%",
+          "left": "60%"
+        }
+      },
+      {
+        "text": "Liposuction",
+        "link": "/liposuction",
+        "pointerType": 4,
+        "position": {
+          "top": "60%",
+          "left": "50%"
+        }
+      },
+      {
+        "text": "Arm lift",
+        "link": "/arm-lift",
+        "pointerType": 2,
+        "position": {
+          "top": "40%",
+          "left": "70%"
+        }
+      },
+      {
+        "text": "Abdominoplasty",
+        "link": "/abdominoplasty",
+        "pointerType": 1,
+        "position": {
+          "top": "50%",
+          "left": "20%"
+        }
+      },
+      {
+        "text": "Breast augmentation",
+        "link": "/breast-augmentation",
+        "pointerType": 5,
+        "position": {
+          "top": "30%",
+          "left": "30%"
+        }
+      }
+    ]
+  },
+  {
+    "title": "DENTAL CARE",
+    "imageSrc": "assets/images/treatments/dental-care.png",
+    "link": "Dental Care",
+    "pointers": [
+      {
+        "text": "Orthodontics",
+        "link": "/orthodontics",
+        "pointerType": 1,
+        "position": {
+          "top": "45%",
+          "left": "60%"
+        }
+      },
+      {
+        "text": "General Dentistry",
+        "link": "/general-dentistry",
+        "pointerType": 2,
+        "position": {
+          "top": "62%",
+          "left": "60%"
+        }
+      },
+      {
+        "text": "Dental Implantology",
+        "link": "/dental-implantology",
+        "pointerType": 5,
+        "position": {
+          "top": "65%",
+          "left": "40%"
+        }
+      },
+      {
+        "text": "Prosthodontics",
+        "link": "/prosthodontics",
+        "pointerType": 2,
+        "position": {
+          "top": "45%",
+          "left": "30%"
+        }
+      },
+      {
+        "text": "Pediatric Dentistry",
+        "link": "/pediatric-dentistry",
+        "pointerType": 3,
+        "position": {
+          "top": "30%",
+          "left": "50%"
+        }
+      }
+    ]
+  }
+]

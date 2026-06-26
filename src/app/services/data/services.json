@@ -1,0 +1,317 @@
+[
+  {
+    "id": "skin-care",
+    "title": "Skin Care",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/skin-care.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal",
+        "image": "assets/images/services/skin-treatments/hair-removal.png"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal",
+        "image": "assets/images/services/skin-treatments/tottoo-removal.png"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light",
+        "image": "assets/images/services/skin-treatments/soft-light.png"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal",
+        "image": "assets/images/services/skin-treatments/pigmentation-removal.png"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal",
+        "image": "assets/images/services/skin-treatments/acne-scar-removal.png"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal",
+        "image": "assets/images/services/skin-treatments/acne-scar-removal.png"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal",
+        "image": "assets/images/services/skin-treatments/acne-scar-removal.png"
+      }
+    ]
+  },
+  {
+    "id": "dental-care",
+    "title": "Dental Service",
+    "subTitle": "SMILE WITH CONFIDENCE",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/dental-service.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  },
+  {
+    "id": "hair-care",
+    "title": "Hair Service",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/hair-care.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  },
+  {
+    "id": "laser-treatments",
+    "title": "Laser Treatments",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/laser-treatment.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  },
+  {
+    "id": "plastic-surgery",
+    "title": "Plastic Surgery",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/plastic-surgery.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  },
+  {
+    "id": "general-surgery",
+    "title": "General Surgery",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/general-surgery.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  },
+  {
+    "id": "physiotherapy",
+    "title": "Physiotherapy",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/physiotherapy.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  },
+  {
+    "id": "obs",
+    "title": "Obs & Gynecology",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/obs.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  },
+  {
+    "id": "cosmetic",
+    "title": "Non-Invasive Injectable Cosmetic",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/cosmetic.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  },
+  {
+    "id": "other-clinics",
+    "title": "Other Clinics",
+    "subTitle": "SHINE AND GLOW WITH",
+    "mainImage": "assets/images/services/main-skincare.png",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns. Whether you’re battling acne, seeking hydration, or combating signs of aging, our skilled estheticians will craft a facial experience tailored just for you.At iRoyal Aesthetic, we are dedicated to providing you with the most effective and advanced skincare treatments available. Contact us today to schedule a consultation and discover the perfect solution for your skincare needs.",
+    "image": "assets/images/services/other-clinics.png",
+    "treatments": [
+      {
+        "name": "Hair Removal",
+        "slug": "hair-removal"
+      },
+      {
+        "name": "Tattoo Removal",
+        "slug": "tattoo-removal"
+      },
+      {
+        "name": "Soft Light",
+        "slug": "soft-light"
+      },
+      {
+        "name": "Pigmentation Removal",
+        "slug": "pigmentation-removal"
+      },
+      {
+        "name": "Acne Scar Removal",
+        "slug": "acne-scar-removal"
+      }
+    ]
+  }
+]

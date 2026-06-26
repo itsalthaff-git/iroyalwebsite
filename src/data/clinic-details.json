@@ -1,0 +1,26 @@
+{
+  "details": {
+    "address": {
+      "street": "201 Jumeirah St - Jumeirah",
+      "city": "Jumeirah 1 - Dubai",
+      "country": "United Arab Emirates",
+      "googleMapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26706.801399537926!2d55.243839010185624!3d25.212437824171612!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43a47f1b3faf%3A0x5226b7ea3036f578!2siRoyal%20Aesthetic!5e0!3m2!1sen!2slk!4v1716835780829!5m2!1sen!2slk"
+    },
+    "phone": "+971 4 252 9797",
+    "email": "info@iroyalaesthetic.com",
+    "feedbackEmail": "feedback@iroyalaesthetic.com",
+    "openingHours": "Saturday - Thursday: 11 AM to 5 PM | 8 PM to 2 AM",
+    "closingHours": "Friday: Closed"
+  },
+  "socialLinks": {
+    "facebook": "https://www.facebook.com/iroyalaestheticpc/",
+    "twitter": "",
+    "instagram": "https://www.instagram.com/iroyalaesthetic/",
+    "linkedIn": ""
+  },
+  "actionButton": {
+    "phone": "+971 4 252 9797",
+    "email": "mailto:your-email@example.com",
+    "whatsApp": "https://wa.me/your-number"
+  }
+}

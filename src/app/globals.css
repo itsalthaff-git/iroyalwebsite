@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'reckless-neue';
+  src: url('/assets/fonts/RecklessNeue-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'reckless-neue-bold';
+  src: url('/assets/fonts/RecklessNeue-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+html,
+body {
+  font-family: 'reckless-neue', sans-serif;
+}
+
+.swiper-wrapper {
+  transition-timing-function: linear;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: #404650 !important;
+}
+
+.swiper-pagination {
+  position: static !important;
+  margin-top: 10px;
+}
+
+.swiper-pagination-bullet-active {
+  background: #283651 !important;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f0f3fa;
+  }
+}
+
+@layer utilities {
+  .btn-primary {
+    @apply transform rounded-3xl bg-blue-dark px-6 py-3 font-primary text-sm capitalize text-white transition-transform duration-300 ease-in-out;
+  }
+
+  .btn-primary-sm {
+    @apply rounded-3xl bg-blue-dark px-4 py-2 font-primary text-sm capitalize text-white;
+  }
+
+  .btn-primary:hover {
+    @apply -translate-y-1;
+  }
+
+  .link-text {
+    @apply text-center text-base font-extrabold uppercase tracking-wide text-blue-dark;
+  }
+}

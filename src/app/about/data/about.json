@@ -1,0 +1,60 @@
+{
+  "aboutImages": [
+    {
+      "id": 1,
+      "imageUrl": "assets/images/about/about-1.png"
+    },
+    {
+      "id": 2,
+      "imageUrl": "assets/images/about/about-3.png"
+    },
+    {
+      "id": 3,
+      "imageUrl": "assets/images/about/about-4.png"
+    },
+    {
+      "id": 4,
+      "imageUrl": "assets/images/about/about-3.png"
+    },
+    {
+      "id": 5,
+      "imageUrl": "assets/images/about/about-1.png"
+    },
+    {
+      "id": 6,
+      "imageUrl": "assets/images/about/about-4.png"
+    }
+  ],
+  "serviceData": [
+    {
+      "id": 1,
+      "imageUrl": "assets/images/about/service-image-1.png",
+      "title": "Face Treatment"
+    },
+    {
+      "id": 2,
+      "imageUrl": "assets/images/about/service-image-2.png",
+      "title": "Body Treatment"
+    },
+    {
+      "id": 3,
+      "imageUrl": "assets/images/about/service-image-3.png",
+      "title": "Breast Treatment"
+    },
+    {
+      "id": 4,
+      "imageUrl": "assets/images/about/service-image-4.png",
+      "title": "Mens Treatment"
+    },
+    {
+      "id": 5,
+      "imageUrl": "assets/images/about/service-image-5.png",
+      "title": "Hair Treatment"
+    },
+    {
+      "id": 6,
+      "imageUrl": "assets/images/about/service-image-6.png",
+      "title": "Nose Treatment"
+    }
+  ]
+}

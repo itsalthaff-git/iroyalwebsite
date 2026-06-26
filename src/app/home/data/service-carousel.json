@@ -1,0 +1,16 @@
+[
+  {
+    "image": "assets/images/services/face-treatment.png",
+    "title": "Face Treatments",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns.",
+    "buttonText": "Book a Consultant",
+    "textPosition": "left"
+  },
+  {
+    "image": "assets/images/services/face-treatment.png",
+    "title": "Face Treatments",
+    "description": "Our facial treatments are the cornerstone of achieving healthy, radiant skin. At iRoyal Aesthetic, we offer a range of customized facials designed to address your unique skin concerns.",
+    "buttonText": "Book a Consultant",
+    "textPosition": "right"
+  }
+]

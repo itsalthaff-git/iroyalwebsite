@@ -1,0 +1,28 @@
+{
+  "aboutImages": [
+    {
+      "id": 1,
+      "imageUrl": "assets/images/about/about-1.png"
+    },
+    {
+      "id": 2,
+      "imageUrl": "assets/images/about/about-2.png"
+    },
+    {
+      "id": 3,
+      "imageUrl": "assets/images/about/about-3.png"
+    },
+    {
+      "id": 4,
+      "imageUrl": "assets/images/about/about-4.png"
+    },
+    {
+      "id": 5,
+      "imageUrl": "assets/images/about/about-5.png"
+    },
+    {
+      "id": 6,
+      "imageUrl": "assets/images/about/about-3.png"
+    }
+  ]
+}

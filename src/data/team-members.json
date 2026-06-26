@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Dr Zeyad Alfayadh",
+    "position": "Prosthodontist - Implantologist",
+    "imageSrc": "assets/images/team/team-member-inner-1.png",
+    "experience": "5 years",
+    "workArea": "London"
+  },
+  {
+    "id": 2,
+    "name": "Dr Zeyad Alfayadh",
+    "position": "Prosthodontist - Implantologist",
+    "imageSrc": "assets/images/team/team-member-inner-2.png",
+    "experience": "5 years",
+    "workArea": "London"
+  },
+  {
+    "id": 3,
+    "name": "Dr Zeyad Alfayadh",
+    "position": "Prosthodontist - Implantologist",
+    "imageSrc": "assets/images/team/team-member-inner-3.png",
+    "experience": "5 years",
+    "workArea": "London"
+  },
+  {
+    "id": 4,
+    "name": "Dr Zeyad Alfayadh",
+    "position": "Prosthodontist - Implantologist",
+    "imageSrc": "assets/images/team/team-member-inner-4.png",
+    "experience": "5 years",
+    "workArea": "London"
+  },
+  {
+    "id": 5,
+    "name": "Dr Zeyad Alfayadh",
+    "position": "Prosthodontist - Implantologist",
+    "imageSrc": "assets/images/team/team-member-inner-5.png",
+    "experience": "5 years",
+    "workArea": "London"
+  },
+  {
+    "id": 6,
+    "name": "Dr Zeyad Alfayadh",
+    "position": "Prosthodontist - Implantologist",
+    "imageSrc": "assets/images/team/team-member-inner-6.png",
+    "experience": "5 years",
+    "workArea": "London"
+  },
+  {
+    "id": 7,
+    "name": "Dr Zeyad Alfayadh",
+    "position": "Prosthodontist - Implantologist",
+    "imageSrc": "assets/images/team/team-member-inner-7.png",
+    "experience": "5 years",
+    "workArea": "London"
+  },
+  {
+    "id": 8,
+    "name": "Dr Zeyad Alfayadh",
+    "position": "Prosthodontist - Implantologist",
+    "imageSrc": "assets/images/team/team-member-inner-8.png",
+    "experience": "5 years",
+    "workArea": "London"
+  }
+]

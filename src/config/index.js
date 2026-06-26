@@ -1,0 +1,6 @@
+export const SPLASH_SCREEN_TIMEOUT = 2000;
+export const AUTOPLAY_HOME_PAGE_SERVICE_CAROUSEL = true;
+export const AUTOPLAY_SERVICE_PAGE_DOCTOR_CAROUSEL = true;
+export const AUTOPLAY_RESULTS_CAROUSEL = false;
+export const AUTOPLAY_PACKAGES_CAROUSEL = false;
+export const AUTOPLAY_COURSES_CAROUSEL = true;

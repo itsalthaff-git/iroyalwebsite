@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Carbon Laser",
+    "subtitle": "Recommended for above 30's",
+    "imageUrl": "assets/images/packages/package-1.png",
+    "slug": "carbon-laser",
+    "price": 100,
+    "description": "Carbon Laser is a non-invasive treatment that is highly effective in treating acne, acne scars, enlarged pores, pigmentation, and dull skin. It is also known as the Hollywood Peel. The treatment is suitable for all skin types and is a great way to refresh and rejuvenate your skin. The Carbon Laser treatment is a two-step process. "
+  },
+  {
+    "title": "Photo Facial",
+    "subtitle": "Recommended for above 40's",
+    "imageUrl": "assets/images/packages/package-2.png",
+    "slug": "photo-facial-above-40",
+    "price": 200,
+    "description": "Photo Facial is a non-invasive treatment that uses intense pulsed light (IPL) to improve the appearance of the skin. It is highly effective in treating sun damage, age spots, freckles, broken capillaries, and redness. The treatment is suitable for all skin types and is a great way to refresh and rejuvenate your skin. The Photo Facial treatment is a quick and painless procedure that requires no downtime. Most patients see immediate results after just one treatment. For best results, a series of treatments is recommended."
+  },
+  {
+    "title": "Hydrafacial",
+    "subtitle": "Recommended for all ages",
+    "imageUrl": "assets/images/packages/package-3.png",
+    "slug": "hydrafacial-all-ages",
+    "price": 300,
+    "description": "Hydrafacial is a non-invasive treatment that uses a patented technology to cleanse, exfoliate, extract, and hydrate the skin. It is highly effective in treating acne, blackheads, whiteheads, enlarged pores, and oily skin. The treatment is suitable for all skin types and is a great way to refresh and rejuvenate your skin. The Hydrafacial treatment is a quick and painless procedure that requires no downtime. Most patients see immediate results after just one treatment. For best results, a series of treatments is recommended."
+  },
+  {
+    "title": "Carbon Laser",
+    "subtitle": "Recommended for all ages",
+    "imageUrl": "assets/images/packages/package-4.png",
+    "slug": "carbon-laser-all-ages-1",
+    "price": 400,
+    "description": "Carbon Laser is a non-invasive treatment that is highly effective in treating acne, acne scars, enlarged pores, pigmentation, and dull skin. It is also known as the Hollywood Peel. The treatment is suitable for all skin types and is a great way to refresh and rejuvenate your skin. The Carbon Laser treatment is a two-step process. The first step involves applying a layer of liquid carbon to the skin. The carbon absorbs oil, dirt, and dead skin cells from the skin's surface. The second step involves using a laser to heat the carbon, which causes it to vaporize. The laser energy also stimulates collagen production, which helps to tighten the skin and reduce the appearance of fine lines and wrinkles. The treatment is quick, painless, and requires no downtime. Most patients see immediate results after just one treatment. For best results, a series of treatments is recommended."
+  },
+  {
+    "title": "Carbon Laser",
+    "subtitle": "Recommended for all ages",
+    "imageUrl": "assets/images/packages/package-2.png",
+    "slug": "carbon-laser-all-ages-2",
+    "price": 500,
+    "description": "Carbon Laser is a non-invasive treatment that is highly effective in treating acne, acne scars, enlarged pores, pigmentation, and dull skin. It is also known as the Hollywood Peel. The treatment is suitable for all skin types and is a great way to refresh and rejuvenate your skin. The Carbon Laser treatment is a two-step process. The first step involves applying a layer of liquid carbon to the skin. The carbon absorbs oil, dirt, and dead skin cells from the skin's surface. The second step involves using a laser to heat the carbon, which causes it to vaporize. The laser energy also stimulates collagen production, which helps to tighten the skin and reduce the appearance of fine lines and wrinkles. The treatment is quick, painless, and requires no downtime. Most patients see immediate results after just one treatment. For best results, a series of treatments is recommended."
+  }
+]
